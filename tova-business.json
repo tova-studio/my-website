@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-11-27T01:54:59.212Z",
+  "slug": "rivertowncafe",
+  "name": "My Website",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Cafes",
+    "niche": "cafes",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+6433270304",
+    "email": "info@rivertowncafe.nz",
+    "address": "77 Williams St, Kaiapoi",
+    "hours": [
+      "Monday-Friday 7:30am-3pm"
+    ]
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/1417712091805338"
+  },
+  "about": {
+    "tagline": "Rivertown Cafe"
+  },
+  "before": {
+    "url": "http://www.rivertowncafe.nz/",
+    "domain": "rivertowncafe.nz",
+    "finalUrl": "http://www.rivertowncafe.nz/",
+    "title": "Rivertown Cafe",
+    "pages": 3,
+    "score": 55,
+    "assessedAt": "2026-11-26T13:45:22.034Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://www.rivertowncafe.nz/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "4 of 5 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/my-website/",
+    "repoUrl": "https://github.com/tova-studio/my-website",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-11-27T01:54:59.212Z"
+  }
+}
